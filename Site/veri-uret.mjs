@@ -89,22 +89,3 @@ for (const id of recordIds) {
 const siteData = { records, sources, findings, questions };
 writeFileSync(new URL('./veri.js', import.meta.url), 'export default ' + JSON.stringify(siteData) + '\n');
 
-if (process.argv.includes('--tek-dosya')) {
-  const readAsset = name => readFileSync(new URL(name, import.meta.url));
-  const embeddedData = JSON.stringify(siteData).replaceAll('<', '\\u003c');
-  const baby = 'data:image/png;base64,' + readAsset('./assets/bebek.png').toString('base64');
-  const happyBaby = 'data:image/png;base64,' + readAsset('./assets/bebek-mutlu.png').toString('base64');
-  const script = readAsset('./site.js').toString()
-    .replace("import data from './veri.js';", () => 'const data = ' + embeddedData + ';');
-  const cover = 'data:image/jpeg;base64,' + readAsset('./assets/kapak.jpg').toString('base64');
-  const icon = 'data:image/png;base64,' + readAsset('./assets/atlas.png').toString('base64');
-  const page = readAsset('./index.html').toString()
-    .replace('<link rel="stylesheet" href="stil.css">', () => '<style>' + readAsset('./stil.css') + '</style>')
-    .replace('<script type="module" src="site.js"></script>', '')
-    .replace('assets/kapak.jpg', () => cover)
-    .replace('assets/atlas.png', () => icon)
-    .replaceAll('assets/bebek.png', () => baby)
-    .replace('assets/bebek-mutlu.png', () => happyBaby)
-    .replace('</body>', () => '<script>' + script + '</script>\n</body>');
-  writeFileSync(new URL('../Mit Atlası.html', import.meta.url), page);
-}

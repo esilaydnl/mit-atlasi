@@ -272,32 +272,16 @@ function drawArchive(previous, count) {
   return picked;
 }
 
-function drawExtras(live, previous, count) {
-  const available = shuffled(live);
+function drawExtras(previous, count) {
   const backup = shuffled(backupQuestions);
   const newToVisitor = item => !extraHistory.has(item.id);
   const usedBefore = item => extraHistory.has(item.id) && !previous.has(item.id);
   const next = [
-    ...available.filter(newToVisitor), ...available.filter(usedBefore),
     ...backup.filter(newToVisitor), ...backup.filter(usedBefore),
-    ...available.filter(item => previous.has(item.id)), ...backup.filter(item => previous.has(item.id))
+    ...backup.filter(item => previous.has(item.id))
   ].slice(0, count);
   next.forEach(item => extraHistory.add(item.id));
   return next;
-}
-
-async function readLiveExtras() {
-  if (!['http:', 'https:'].includes(location.protocol)) return [];
-  try {
-    const response = await fetch('/api/canli-test', { cache: 'no-store', signal: AbortSignal.timeout(4900) });
-    if (response.ok) {
-      const result = await response.json();
-      if (Array.isArray(result.questions)) return result.questions;
-    }
-  } catch {
-    // Verified offline cards keep the quiz playable if a guide is unreachable.
-  }
-  return [];
 }
 
 async function startRound(moveFocus = false) {
@@ -305,11 +289,10 @@ async function startRound(moveFocus = false) {
   preparing = true;
   quizBaby.classList.remove('is-happy', 'is-milestone');
   quizHost.setAttribute('aria-busy', 'true');
-  quizHost.innerHTML = '<div class="quiz-start" role="status"><h3>Yeni tur hazırlanıyor…</h3><p>Güncel sağlık rehberlerine bakılıyor.</p></div>';
-  const live = await readLiveExtras();
+  quizHost.innerHTML = '<div class="quiz-start" role="status"><h3>Yeni tur hazırlanıyor…</h3></div>';
   const previous = new Set(quiz.map(item => item.id));
   quiz = drawArchive(previous, roundSize - 2);
-  for (const extra of drawExtras(live, previous, 2)) {
+  for (const extra of drawExtras(previous, 2)) {
     quiz.splice(Math.floor(Math.random() * (quiz.length + 1)), 0, extra);
   }
   questionIndex = 0;
@@ -409,7 +392,7 @@ function renderQuiz() {
   <div class="swipe-stage${answered ? '' : ' dealt'}">
     <article class="swipe-card${answered ? (hit ? ' is-correct' : ' is-wrong') : ' is-playable'}"
       ${answered ? '' : 'tabindex="0" aria-describedby="test-tarif"'} aria-labelledby="quiz-statement">
-      <div class="swipe-card-top"><span>${textEscape(record?.tema || (item.live ? 'Canlı rehberden' : 'Arşiv dışı soru'))}</span><span class="swipe-flower" aria-hidden="true">✿</span></div>
+      <div class="swipe-card-top"><span>${textEscape(record?.tema || 'Arşiv dışı soru')}</span><span class="swipe-flower" aria-hidden="true">✿</span></div>
       <h3 id="quiz-statement">${textEscape(item.statement)}</h3>
       ${answered ? `<span class="swipe-verdict">${item.correct ? '✓ Doğru' : '× Yanlış'}</span>` : '<span class="swipe-preview" aria-hidden="true"></span><span class="swipe-grip" aria-hidden="true">•••</span>'}
     </article>
