@@ -82,4 +82,4 @@ Site hiçbir kurulum, hesap veya izleme aracı kullanmaz, her şey tarayıcıda 
 
 ## Lisans
 
-[MIT](LICENSE) © 2026 Esila
+[MIT](LICENSE) © 2026 Esila Aydınlı
