@@ -1,0 +1,6 @@
+"set_id","veri_seti","coğrafya","erişim","kullanım","url"
+"D-JECS","Japan Environment and Children's Study","Japonya","Bireysel veri yetkili erişim, yayımlanmış tablo açık","K03 Tablo 2 sayıları çıkarıldı ve M04 oranları yeniden hesaplandı","https://www.env.go.jp/chemi/ceh/en/"
+"D-TNSA","Türkiye Nüfus ve Sağlık Araştırması 2018","Türkiye","Raporlar açık, mikro veri onayla","Doğum öncesi bakım için bağlam adayı. Bu çalışmada mikro veri analizi yapılmadı.","https://hips.hacettepe.edu.tr/tr/menu/nufus_ve_saglik_arastirmalari_seris-28"
+"D-PRAMS","Pregnancy Risk Assessment Monitoring System","ABD","Soru formları açık, CDC sayfasına göre ARF talepleri şu anda işlenmiyor","Aşı ve perinatal sağlık bağlamı. 20 mite maruziyet ölçümü veya mikro veri analizi yok.","https://www.cdc.gov/prams/php/data-research/"
+"D-TIK","Perkins Storm ve ark. TikTok kodlama örneklemi","İngilizce içerik","Yayımlanmış toplu analiz, gönderi düzeyi veri bu incelemede elde edilmedi","S02 örneklem ve egzersiz uyumu toplulaştırılarak kaydedildi.","https://pubmed.ncbi.nlm.nih.gov/41767876/"
+"D-SOS","Drummond ve ark. sosyal video örneklemi","Dört platform","Yayımlanmış toplu analiz, video düzeyi veri bu incelemede elde edilmedi","S01 örneklem büyüklüğü kaydedildi.","https://pubmed.ncbi.nlm.nih.gov/38766882/"

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#281036">
+  <meta name="description" content="Gebelik öncesinden lohusalığa, mitleri ve toplumsal beklentileri kaynaklarıyla inceleyen etkileşimli araştırma.">
+  <title>Mit Atlası: Gebelik, inanışlar ve ruh sağlığı</title>
+  <link rel="icon" href="assets/atlas.png" type="image/png">
+  <link rel="stylesheet" href="stil.css">
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#arsiv">İçeriğe geç</a>
+  <header class="mast">
+    <div class="wrap nav">
+      <a href="#baslangic" class="wordmark"><span aria-hidden="true">✿</span> Mit Atlası<span class="period">.</span></a>
+      <nav aria-label="Ana menü">
+        <a href="#arsiv">Mit arşivi</a>
+        <a href="#psikoloji">Ruh sağlığı</a>
+        <a href="#analiz">Veri</a>
+        <a href="#yontem">Kaynaklar</a>
+      </nav>
+      <a class="nav-quiz" href="#test">Mini test <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="baslangic">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> Gebelik ve toplumsal inanışlar</p>
+          <h1 id="hero-title">Herkesin<br>bir sözü<br><em>var<span>.</span></em></h1>
+          <p class="intro">Aileden gelen öğütler, ekranda dolaşan iddialar ve “iyi anne” beklentileri… Gebelik öncesinden lohusalığa, bu sözlerin dayanağını ve kadınlar üzerindeki yükünü incele.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#arsiv">Mitleri keşfet <span aria-hidden="true">↘</span></a>
+            <button class="button secondary" id="rastgele" type="button">Bir mit aç <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/kapak.jpg" width="1254" height="1254" alt="Renkli nakış motifleri ve konuşma balonları arasında düşünen gebe bir kadın illüstrasyonu" fetchpriority="high">
+          <span class="stamp" aria-hidden="true"><span>✴</span> DUYDUN<br>MU?</span>
+        </div>
+        <span class="baby-sticker baby-sticker--hero" aria-hidden="true"><img src="assets/bebek.png" width="280" height="280" alt="" decoding="async"></span>
+      </div>
+    </section>
+    <div class="ribbon" aria-label="Dönemlere göre keşfet">
+      <div class="wrap ribbon-links"><a href="#arsiv" data-phase="Gebelik öncesi">Gebelik öncesi <strong data-count-phase="Gebelik öncesi"></strong></a><a href="#arsiv" data-phase="Gebelik">Gebelik <strong data-count-phase="Gebelik"></strong></a><a href="#arsiv" data-phase="Doğum sonrası">Doğum sonrası <strong data-count-phase="Doğum sonrası"></strong></a></div>
+    </div>
+
+    <section class="archive wrap section" id="arsiv" aria-labelledby="archive-title">
+      <div class="section-top">
+        <div><p class="eyebrow">✦ İddialar ve beklentiler</p><h2 id="archive-title">Mit arşivi<span>.</span></h2></div>
+        <p>Kültürel kayıtları, çevrimiçi örnekleri ve araştırma bulgularını kartlardan karşılaştır.</p>
+      </div>
+      <form id="filtreler" class="filters" role="search" aria-label="Mit arşivinde ara">
+        <label class="search-field">Mit ara<input id="arama" type="search" placeholder="Emzirme, beslenme, lohusalık…" autocomplete="off"></label>
+        <label>Dönem<select id="donem"><option value="">Tüm dönemler</option></select></label>
+        <label>Konu<select id="konu"><option value="">Tüm konular</option></select></label>
+        <label>Aktarım kanalı<select id="kanal"><option value="">Tüm kanallar</option></select></label>
+        <label>Kanıt durumu<select id="kanit"><option value="">Tüm durumlar</option></select></label>
+        <button type="reset" class="text-button">Temizle</button>
+      </form>
+      <p id="sonuc" class="result" aria-live="polite"></p>
+      <ul class="card-grid" id="kartlar"></ul>
+      <div class="more"><button class="button secondary" id="daha" hidden>Diğer kartları göster <span aria-hidden="true">↓</span></button></div>
+      <noscript>Arşivi, grafikleri ve mini testi açmak için JavaScript etkin olmalı.</noscript>
+    </section>
+
+    <section class="mind section" id="psikoloji" aria-labelledby="mind-title">
+      <div class="wrap">
+        <div class="section-top">
+          <div><p class="eyebrow">✦ Üç dönemde ruh sağlığı</p><h2 id="mind-title">Sözün yükü<span>.</span></h2></div>
+          <p>Damgalama, yanlış yapma korkusu ve yetişme baskısı farklı dönemlerde farklı biçimler alıyor.</p>
+        </div>
+        <div class="phase-buttons" id="psikoloji-sec" aria-label="Ruh sağlığı dönemi"></div>
+        <div id="psikoloji-panel" class="mind-panel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="analiz" aria-labelledby="analysis-title">
+      <div class="section-top">
+        <div><p class="eyebrow">✦ Veri ve yorum</p><h2 id="analysis-title">Sayıların izi<span>.</span></h2></div>
+        <p>Arşivdeki kayıtları incele ve bir araştırma sonucunda paydanın yorumu nasıl değiştirdiğini gör.</p>
+        <span class="baby-sticker baby-sticker--analysis" aria-hidden="true"><img src="assets/bebek.png" width="280" height="280" alt="" loading="lazy" decoding="async"></span>
+      </div>
+      <div class="analysis-grid">
+        <article class="data-card coverage">
+          <h3>Arşivde hangi dönemler var?</h3>
+          <p>Çubuklar bu arşivdeki kayıt sayısını gösterir. Döneme tıklayarak ilgili kartları aç.</p>
+          <div id="dagilim"></div>
+        </article>
+        <article class="data-card jecs">
+          <p class="eyebrow">JECS · Japonya kohortu</p>
+          <h3>Bulantı ve cinsiyet tahmini</h3>
+          <div class="chart-controls" id="jecs-sec" aria-label="Karşılaştırma türü">
+            <button type="button" data-chart="composition" aria-pressed="true">Kız fetüs oranı</button>
+            <button type="button" data-chart="severity" aria-pressed="false">Şiddetli bulantı oranı</button>
+          </div>
+          <div id="jecs-grafik" aria-live="polite"></div>
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6680056/" target="_blank" rel="noopener noreferrer">Mitsuda ve ark. · Tablo 2 ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiz section" id="test" aria-labelledby="quiz-title">
+      <div class="wrap quiz-layout">
+        <div class="quiz-intro">
+          <p class="eyebrow">✦ Mini bilgi testi</p><h2 id="quiz-title">Mit mi,<br>kanıt mı<span>?</span></h2>
+          <p id="test-tarif">Her turda sekiz kart. Doğruysa sağa, yanlışsa sola kaydır. Düğmeler ve klavyedeki ok tuşları da çalışır.</p>
+          <button class="quiz-sound" id="test-ses" type="button" aria-label="Kutlama sesi" aria-pressed="true"><span aria-hidden="true">♪ Ses açık</span></button>
+          <span class="baby-sticker baby-sticker--quiz" id="test-bebek" aria-hidden="true">
+            <span class="quiz-baby-frames">
+              <img class="sleeping-baby" src="assets/bebek.png" width="280" height="280" alt="" decoding="async">
+              <img class="smiling-baby" src="assets/bebek-mutlu.png" width="280" height="280" alt="" decoding="async">
+            </span>
+            <span class="quiz-baby-star star-left">✦</span><span class="quiz-baby-star star-right">✸</span>
+          </span>
+        </div>
+        <div class="quiz-card" id="test-icerik" aria-label="Doğru veya yanlış kartları"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="yontem" aria-labelledby="method-title">
+      <div class="section-top">
+        <div><p class="eyebrow">✦ Araştırmanın dayanağı</p><h2 id="method-title">Kaynaklar<span>.</span></h2></div>
+      </div>
+      <div class="method">
+        <details><summary>Son literatür taraması</summary>
+          <p><strong>Gebelikte kilo ve beslenme.</strong> 117 kontrollü çalışmayı birleştiren derlemede beslenme ve hareket desteği alan gruplarda gebelik boyunca ortalama kilo artışı yaklaşık 1,15 kg daha azdı. Bu sayı, verilen kiloyu değil, grupların ortalama kilo artışı farkını gösterir. <a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2787201" target="_blank" rel="noopener noreferrer">Teede ve ark. ↗</a></p>
+          <p><strong>İnanışın yaygınlığı.</strong> Türkiye’de yayımlanan bir çalışmada 368 katılımcının 350’si gebelikte cinsel ilişkinin bebeğe zarar verdiği ifadesini doğru buldu. Mersin’de 342 kişinin katıldığı ayrı bir araştırmada gebelikte saç kestirmeme inanışı %47,1 oranında kaydedildi. Bu oranlar ilgili araştırma gruplarına ait. <a href="https://dergipark.org.tr/tr/download/article-file/445585" target="_blank" rel="noopener noreferrer">Zeynep Kamil Tıp Bülteni ↗</a> · <a href="https://dergipark.org.tr/tr/pub/esbder/article/891061" target="_blank" rel="noopener noreferrer">Mersin araştırması ↗</a></p>
+          <p><strong>Benzer çalışmalar.</strong> Tommy’s’in soru temelli mit rehberini, University of Melbourne’un iddia ve araştırma eşleştirmelerini, Pregnancy, Birth and Baby’nin koşula göre değişen önerilerini inceledik. Bunlar açıklama biçimine katkı sağladı. Yaygınlık için saha çalışmalarına, tıbbi değerlendirme için klinik kaynaklara başvurduk. <a href="https://www.tommys.org/pregnancy-information/im-pregnant/early-pregnancy/10-pregnancy-myths" target="_blank" rel="noopener noreferrer">Tommy’s ↗</a> · <a href="https://pursuit.unimelb.edu.au/articles/busting-five-myths-about-pregnancy" target="_blank" rel="noopener noreferrer">University of Melbourne ↗</a> · <a href="https://m.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/herbal-teas-during-pregnancy-and-breastfeeding" target="_blank" rel="noopener noreferrer">Pregnancy, Birth and Baby ↗</a></p>
+        </details>
+        <details open><summary>Etiketleri nasıl okumalı?</summary><p>Geleneksel etiketini saha ve folklor kayıtları, sosyal medya etiketini örnek gönderiler ve içerik araştırmaları, gündelik söylem etiketini ise kurum bilgilendirmelerinde veya literatürde karşılaşılan inanışlar için kullandık. Sosyal medya kayıtları düzeltici içerikleri ve yakın konuları da içerebilir. Arşiv aktarım kanalını ve tarihsel kökeni farklı bilgiler olarak ele alır.</p><p><strong>Çelişiyor</strong> karşı bulguya veya rehberle uyumsuzluğa, <strong>Kısmen</strong> daha dar bir bulguya, <strong>Yetersiz kanıt</strong> sınırlı veya dolaylı veriyle değerlendirilmiş sağlık iddiasına, <strong>Desteklenmiyor</strong> ise araştırmayla temellendirilemeyen toplumsal beklentiye işaret eder.</p></details>
+        <details><summary>Araştırmanın sınırları</summary><p>Arşiv amaçlı ve betimsel taramalara dayanır. Bazı ifadeler saha çalışmalarında belgelenmiştir. Bazıları sağlık rehberlerindeki önerilerden oluşturulmuştur. Bu ifadelerin nerede yayıldığı bilinmiyorsa kartta “Kanalı belirsiz” yazar. Arşiv sayıları inanışların toplumdaki sıklığını göstermez. Kartlardaki olası zarar etiketleri, zarar yollarının niteliğini açıklar. Platform kayıtları içeriklerin erişim düzeyi ve tutumuyla birlikte sunulur.</p><p>Bu site genel bilgi verir. Kişisel bir sağlık kararı için sağlık uzmanına danışılabilir.</p></details>
+        <details><summary>Kaynak dizinini aç <span id="kaynak-sayisi"></span></summary><ul id="kaynaklar" class="sources source-index"></ul></details>
+      </div>
+    </section>
+  </main>
+  <footer class="mast"><div class="wrap footer"><a class="wordmark" href="#baslangic"><span aria-hidden="true">✿</span> Mit Atlası<span class="period">.</span></a><span>Gebelik Mitlerinin Toplumsal Etkisinin İncelenmesi</span><a href="#baslangic">Başa dön ↑</a></div></footer>
+  <dialog id="mit-detay" aria-labelledby="detay-baslik"><div class="dialog-inner"><div class="dialog-head"><span id="detay-kod"></span><form method="dialog"><button class="close" aria-label="Kartı kapat" autofocus>×</button></form></div><div id="detay-icerik"></div></div></dialog>
+</body>
+</html>

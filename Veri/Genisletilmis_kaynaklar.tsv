@@ -1,0 +1,53 @@
+kaynak_id	kurum_yazar	başlık	tür	url	ilgili_konum
+N01	NHS	Trying to get pregnant	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/trying-for-a-baby/trying-to-get-pregnant/	Değerlendirmeye başlama zamanı ve erken başvuru koşulları
+N02	NHS	Pregnancy vitamins and supplements	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/keeping-well/pregnancy-vitamins-and-supplements/	Folik asit ve A vitamini
+N03	WHO	Intrauterine devices (IUDs)	Kurum bilgi notu	https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices	Doğurganlığın geri dönmesi, uygunluk ve enfeksiyonlardan korunma
+N04	WHO	Emergency contraception	Kurum bilgi notu	https://www.who.int/news-room/fact-sheets/detail/emergency-contraception	Acil kontrasepsiyonun etki mekanizması
+N05	ASRM ve ACOG	Prepregnancy counseling	Uzman komitesi rehberi	https://www.asrm.org/practice-guidance/practice-committee-documents/prepregnancy-counseling-2019/	Kronik hastalıklar ve kullanılan ilaçların gözden geçirilmesi
+N06	NHS	Irregular periods	Kurum bilgilendirmesi	https://www.nhs.uk/symptoms/irregular-periods/	Düzensiz adet ve gebelik olasılığı
+N07	FDA	7 Tips for Cleaning Fruits, Vegetables	Kurum bilgilendirmesi	https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables	Soyma ve kesme öncesinde yıkama
+N08	NHS	Using hair dye in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/best-start-in-life/pregnancy/using-hair-dye-in-pregnancy-is-it-safe/	Gebelikte saç boyası, emilim ve uygulama önlemleri
+N09	NHS	Travelling in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/keeping-well/travelling/	Uçuş, düşük riski ve emniyet kemerinin konumu
+N10	NHS	Stop smoking in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/	Pasif duman, bırakmanın zamanlaması ve elektronik sigara
+N11	NHS	Medicines in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/keeping-well/medicines/	Reçeteli ve reçetesiz ilaçların uygunluğu
+N12	NHS	Vaccinations in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/keeping-well/vaccinations/	Boğmaca aşısı ve gebelikte aşı türleri
+N13	NHS	Screening tests in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/your-pregnancy-care/screening-tests/	Tarama ile tanı ayrımı ve sonuçların yorumu
+N14	NHS	Pre-eclampsia	Kurum bilgilendirmesi	https://www.nhs.uk/conditions/pre-eclampsia/	Belirti vermeyebilen erken bulgular ve gebelik izlemi
+N15	RCOG	Intrahepatic cholestasis of pregnancy	Uzman kuruluşu bilgilendirmesi	https://www.rcog.org.uk/for-the-public/browse-our-patient-information/intrahepatic-cholestasis-of-pregnancy/	Avuç ve tabanlarda kaşıntı, tanı ve değerlendirme
+N16	NHS	Vaginal bleeding in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/	Gebelikte kanamanın olası nedenleri
+N17	NHS	Ectopic pregnancy symptoms	Kurum bilgilendirmesi	https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/	Gebelik testi ve dış gebelik şüphesi
+N18	NHS	Gestational diabetes	Kurum bilgilendirmesi	https://www.nhs.uk/conditions/gestational-diabetes/	Belirtiler, risk etkenleri ve testler
+N19	NHS	Mental health in pregnancy	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/mental-health-in-pregnancy-and-after-the-birth/mental-health/	Gebelikte ruh sağlığı, belirtiler ve tedavi
+N20	T.C. Sağlık Bakanlığı	Gebelikteki şeker tarama testi	Kurum açıklaması	https://www.saglik.gov.tr/TR-3469/gebelikteki-seker-tarama-testi-10042015.html	Şeker taramasının amacı ve güvenliği
+N21	NHS	Pregnancy due date calculator	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/finding-out/due-date-calculator/	Beklenen tarihin tahmin niteliği ve gebelik süresi
+N22	NHS	Signs that labour has begun	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/labour-and-birth/signs-that-labour-has-begun/	Kasılmalar, nişan ve suların açılması
+N23	NICE	Intrapartum care (NG235)	Klinik rehber	https://www.nice.org.uk/guidance/NG235/chapter/recommendations	Doğum pozisyonu, rutin epizyotomi ve göbek kordonu yönetimi
+N24	NICE	Inducing labour (NG207)	Klinik rehber	https://www.nice.org.uk/guidance/NG207/chapter/recommendations	Başlatma yöntemleri ve vajinal doğum beklentisi
+N25	RCOG	Breech baby at the end of pregnancy	Uzman kuruluşu bilgilendirmesi	https://www.rcog.org.uk/for-the-public/browse-our-patient-information/breech-baby-at-the-end-of-pregnancy/	Dışarıdan elle çevirme ve uygunluk
+N26	WHO	Preterm birth	Kurum bilgi notu	https://www.who.int/news-room/fact-sheets/detail/preterm-birth	Tamamlanmış gebelik haftası üzerinden prematürelik tanımı
+N27	Güner Emül, Buldum, Vural ve Bebitova	Gebeliğe Yönelik Bilinen ve Uygulanan Geleneksel Uygulamaların Belirlenmesi	Türkiye saha araştırması	https://dergipark.org.tr/tr/download/article-file/1617560#page=4	Güzel kimselere bakma inanışının kaydı
+N28	Venera Mustafayeva, İstanbul Üniversitesi	İran’da Yaşayan Kaşkay Türklerinin İnançlarının Halk Bilimi Açısından İncelenmesi	Doktora tezi	https://nek.istanbul.edu.tr/ekos/TEZ/ET004504.pdf#page=136	Tutulma sırasında dışarı çıkmaya yüklenen anlam
+N29	NHS	Your body after the birth	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/labour-and-birth/your-body/	Lohusalık kanaması ve mesane kontrolü
+N30	NHS	Caesarean section recovery	Kurum bilgilendirmesi	https://www.nhs.uk/tests-and-treatments/caesarean-section/recovery/	Sezaryenden sonra hareket, iyileşme ve vajinal kanama
+N31	University College London Hospitals NHS Foundation Trust	Advice and exercise following childbirth	Hastane bilgilendirmesi	https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/advice-and-exercise-following-childbirth	Pelvik taban, gebelik ve doğumdan sonra egzersiz
+N32	NHS	Postpartum psychosis	Kurum bilgilendirmesi	https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/	Belirtiler ve acil değerlendirme
+N33	CDC	Maternal diet and breastfeeding	Kurum bilgilendirmesi	https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html	Emzirirken belirli gıdalardan kaçınma gerekliliği
+N34	CDC	Influenza (flu) and breastfeeding	Kurum bilgilendirmesi	https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/flu.html	Bulaş yolu ve emzirme önerileri
+N35	CDC	Prescription medication use and breastfeeding	Kurum bilgilendirmesi	https://www.cdc.gov/breastfeeding-special-circumstances/hcp/vaccine-medication-drugs/prescriptions.html	İlaç güvenliği ve bireysel değerlendirme
+N36	NHS	Mastitis	Kurum bilgilendirmesi	https://www.nhs.uk/conditions/mastitis/	Emzirmenin sürdürülmesi ve sağlık desteği
+N37	CDC	Infant formula preparation and storage	Kurum bilgilendirmesi	https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html	Toz mamanın steril olmaması ve hazırlama oranı
+N38	NHS	Bottle feeding advice	Kurum bilgilendirmesi	https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/advice/	Bebeğin pozisyonu, mola ve biberonu dayamama
+N39	NHS	Your baby's first solid foods	Kurum bilgilendirmesi	https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/	Hazır oluş işaretleri, yumruk emme ve gece uyanma
+N40	NHS	Food allergies in babies and young children	Kurum bilgilendirmesi	https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/	Alerjenlerin tanıtılması ve bireysel risk
+N41	NHS	Foods to avoid giving babies and young children	Kurum bilgilendirmesi	https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/	Tuz ve ana içecek olarak inek sütü
+N42	CDC	Providing care for babies to sleep safely	Kurum bilgilendirmesi	https://www.cdc.gov/sudden-infant-death/sleep-safely/	Sırtüstü pozisyon, düz yüzey, boş yatak ve oda paylaşımı
+N43	NHS	Reflux in babies	Kurum bilgilendirmesi	https://www.nhs.uk/conditions/reflux-in-babies/	Reflüde güvenli uyku ve yatağın başını yükseltmeme
+N44	NHS	Baby myths and facts	Kurum bilgilendirmesi	https://www.nhs.uk/best-start-in-life/baby/baby-basics/baby-myths-and-facts/	Kucaklama, ağlamaya yanıt ve bebek uykusu
+N45	NHS	Colic	Kurum bilgilendirmesi	https://www.nhs.uk/conditions/colic/	Kolik, ebeveyn desteği ve reçetesiz ürünlerin kanıtı
+N46	NHS	Soothing a crying baby	Kurum bilgilendirmesi	https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/	Ağlayan bebeği asla sarsmama ve güvenli mola
+N47	WHO	Caring for a newborn	Kurum bilgilendirmesi	https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/caring-for-newborns	Temiz ve kuru göbek bağı bakımı
+N48	NHS	High temperature (fever) in children	Kurum bilgilendirmesi	https://www.nhs.uk/conditions/fever-in-children/	Üç aydan küçük bebekte ateş eşiği
+N49	NHS	Baby teething symptoms	Kurum bilgilendirmesi	https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/	Diş çıkarmada görülebilen belirtiler
+N50	CDC	Breast milk storage and preparation	Kurum bilgilendirmesi	https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html	Saklama sıcaklığı, sağılmış ve çözündürülmüş süt
+N51	West London NHS Trust	Symptoms and conditions you need help with	Kurum bilgilendirmesi	https://www.westlondon.nhs.uk/our-services/adult/mental-health-services/perinatal-mental-health/symptoms-conditions-you-need-help	Doğum sonrası travma ve travma sonrası stres belirtileri
+N52	NHS	What happens straight after the birth?	Kurum bilgilendirmesi	https://www.nhs.uk/pregnancy/labour-and-birth/what-happens-straight-after/	Sezaryen dahil doğum sonrasında ten tene temas
