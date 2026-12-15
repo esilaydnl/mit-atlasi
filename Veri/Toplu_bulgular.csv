@@ -1,8 +1,0 @@
-"bulgu_id","ilişkili_id","ölçüm","sayı","payda","birim","kaynak_id","not"
-"B01","M04","Şiddetli bulantı grubunda kız fetüs","5422","10019","gebelik","K03","Yayımlanmış Tablo 2, ikizler dışarıda"
-"B02","M04","Tüm tekil gebeliklerde kız fetüs","44245","90826","gebelik","K03","Yayımlanmış Tablo 2"
-"B03","M04","Kız tekil gebeliklerde şiddetli bulantı","5422","44245","gebelik","K03","Yayımlanmış Tablo 2"
-"B04","M04","Erkek tekil gebeliklerde şiddetli bulantı","4597","46581","gebelik","K03","Yayımlanmış Tablo 2"
-"B05","S01","Dört platformdan gebelikte beslenme videoları","62","","video","S01","Üç ayrı kalite sorununu bildiren makale, kesin birleşik yüzde aktarmıyor"
-"B06","S02","TikTok üst sıralardaki gönderi örneklemi","800","","gönderi","S02","Çağdaş tüm içeriklere genellenemez"
-"B07","S02","Egzersiz yönergelerine tam uyum","40.6","","yüzde","S02","800 kaydın tümü yerine incelenen egzersiz içeriğine ilişkin yayımlanmış oran"

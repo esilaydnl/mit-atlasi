@@ -26,7 +26,7 @@ jobs:
       - name: Yayınlanacak dosyaları topla
         run: |
           mkdir _site
-          cp -r Site/index.html Site/site.js Site/stil.css Site/veri.js Site/assets _site/
+          cp -r Site/index.html Site/assets _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
